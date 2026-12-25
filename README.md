@@ -30,7 +30,7 @@ You give your agent a clip or an idea. It writes a short plan and, once you agre
 
 ## Setup
 
-Download this repository, open a terminal in its folder, and run these in order. Python, the connector, the speech model and HyperFrames stay inside this folder.
+Download this repository, open a terminal in its folder, and run these in order. Python, the connector, the speech model and HyperFrames stay inside this folder. Step 5 also adds a few small files outside it, listed there.
 
 ### 1. Tools
 
@@ -66,29 +66,42 @@ curl -L --fail --create-dirs -o models/ggml-large-v3-turbo.bin https://huggingfa
 
 ### 4. Python, only for this project
 
+The Resolve connector and the bridge in step 5 both use this Python.
+
 ```bash
 UV_PYTHON_INSTALL_DIR="$PWD/.tools/python" uv python install 3.12 --no-bin
 ```
 
 ### 5. Resolve connection
 
-This uses [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp). Download the version this was set up with:
+This uses [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp). Download the latest version:
 
 ```bash
-git clone --branch v11.11.2 --depth 1 https://github.com/samuelgursky/davinci-resolve-mcp.git .tools/resolve-mcp
+git clone https://github.com/samuelgursky/davinci-resolve-mcp.git .tools/resolve-mcp
 ```
 
-Run the installer from this project's main folder and choose your agent when asked. It creates the connection file with the paths on your Mac. For Claude Code, that file is `.mcp.json`. It only works on your Mac, so it isn't shared on GitHub.
+Run the installer from this project's main folder. It makes its own Python environment in `.tools/resolve-mcp/venv`, so you don't need to create one. Say yes when it asks, then choose your agent:
 
 ```bash
 .tools/python/cpython-3.12-macos-aarch64-none/bin/python3 .tools/resolve-mcp/install.py
 ```
+
+The installer adds the connection to your agent's settings. Where depends on the agent you choose:
+
+| Agent | Settings file | Works in |
+|---|---|---|
+| Claude Desktop, including its Code tab | `~/Library/Application Support/Claude/claude_desktop_config.json` | The whole app |
+| Claude Code in a terminal | `.mcp.json` in this folder | This project only |
+
+For other agents, see the connector's [install guide](https://github.com/samuelgursky/davinci-resolve-mcp/blob/main/docs/install.md#supported-mcp-clients). The settings contain paths on your Mac, so `.mcp.json` isn't shared on GitHub. Restart your agent afterwards.
 
 Install the bridge, a small script that runs inside Resolve and lets your agent reach it:
 
 ```bash
 .tools/resolve-mcp/venv/bin/python .tools/resolve-mcp/scripts/install_resolve_bridge.py
 ```
+
+This adds files outside this folder: the script in Resolve's own scripts folder, and its settings in `~/.config/davinci-resolve-mcp/`.
 
 ### 6. Open Resolve and check
 
