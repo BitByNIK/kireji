@@ -1,0 +1,25 @@
+# Kireji
+
+Video editing on a Mac with DaVinci Resolve (`davinci-resolve` MCP), HyperFrames, FFmpeg and whisper.cpp. To make or continue a video, start with the `edit-video` skill.
+
+Skills are in `.agents/skills/<name>/SKILL.md`. If they don't load on their own, read the one you need.
+
+## Rules
+
+- Say in plain words what a command does before running it, including checks. The user wants to follow along.
+- Ask before installing, downloading, deleting or updating anything, and before changing files outside the current video's folder.
+- Never change, move or delete original footage or anything in `raw/`. It may be the only copy. Copying clips in is fine.
+- Don't build until the user approves `plan.md`. For videos cut by words, they must approve `cuts.txt` too. Choosing what stays is their decision.
+- Use one Resolve project per video, and confirm which one before the first change. Other projects may hold finished work.
+- Don't upload media or use paid services unless the user asks.
+
+## Known problems
+
+- This setup uses the free version of Resolve. Don't plan around paid features. If one is needed, say so and offer another way.
+- Don't update Resolve. Version 21.1 removed the Python scripting this setup needs.
+- Calling a Resolve tool while Resolve is closed may launch it without the Python setting it needs. Ask the user to open it and start the bridge, as in step 6 of `README.md`.
+- Transcribe with `whisper-cli`, not `whisper-cpp` or `npx hyperframes transcribe`. We already have a better model in `models/`.
+- To avoid a Chrome download, set `HYPERFRAMES_BROWSER_PATH` to the installed Chrome.
+- Resolve rejected the export quality label "Best". The "H.264 Master" preset worked.
+
+Add a problem here only if it would affect other videos. Otherwise use that video's `notes.md`.

@@ -1,0 +1,29 @@
+# Personal
+CLAUDE.local.md
+.claude/settings.local.json
+.mcp.json
+.DS_Store
+
+# Footage, transcripts and exports
+projects/*
+!projects/.gitkeep
+
+# Downloaded tools and models
+.tools/
+models/
+node_modules/
+
+# Third-party skills (install them yourself) and references
+# No slash at the end: the ones in .claude/skills are links, not folders
+.agents/skills/*
+!.agents/skills/edit-video
+!.agents/skills/rough-cut
+!.agents/skills/final-check
+.claude/skills/*
+!.claude/skills/edit-video
+!.claude/skills/rough-cut
+!.claude/skills/final-check
+reference/
+
+# Private spelling list (may hold people's names)
+names.txt

@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "hyperframes": "^0.10.69"
+  },
+  "name": "kireji"
+}
