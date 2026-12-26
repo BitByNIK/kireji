@@ -38,7 +38,7 @@ npx hyperframes doctor
 
 ## 3. Skills
 
-These teach your agent how to use HyperFrames, find ready-made pieces and sounds, and plan movement:
+These teach your agent how to use HyperFrames, find ready-made pieces and sounds, plan movement, and suggest thumbnails:
 
 ```bash
 npx skills add heygen-com/hyperframes --skill hyperframes hyperframes-cli hyperframes-registry media-use
@@ -46,6 +46,10 @@ npx skills add heygen-com/hyperframes --skill hyperframes hyperframes-cli hyperf
 
 ```bash
 npx skills add iart-ai/motion-skills --skill motion-art-direction
+```
+
+```bash
+npx skills add ravsau/youtuber-skills --skill youtube-packaging
 ```
 
 If asked, choose your agent and install for **this project**. You can say no to `find-skills`. It isn't needed, and it installs for your whole Mac.

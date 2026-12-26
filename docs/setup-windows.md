@@ -42,6 +42,7 @@ If your agent still can't find the skills, ask it to read `.agents/skills/edit-v
 ```powershell
 npx skills add heygen-com/hyperframes --skill hyperframes hyperframes-cli hyperframes-registry media-use
 npx skills add iart-ai/motion-skills --skill motion-art-direction
+npx skills add ravsau/youtuber-skills --skill youtube-packaging
 ```
 
 If asked, choose your agent and install for **this project**. You can say no to `find-skills`.

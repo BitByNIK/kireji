@@ -2,7 +2,9 @@
 
 ## Types of video
 
-Kireji is made for motion graphics, talking videos, screen recordings, voiceovers, footage set to music, and shorts cut from a longer video. Your agent picks the steps for yours and shows them in the plan.
+Kireji is meant for any kind of video, in any shape or length. Examples are talking videos, shorts, reels, clips, vlogs, montages, footage set to music, motion graphics, screen recordings and voiceovers.
+
+Tell your agent where you will post it. It suggests the shape, size and steps, and shows them in the plan.
 
 To do only one part, say "Make a rough cut of ..." or "Run a final check on ...".
 
@@ -29,6 +31,18 @@ A style is chosen for each video, and you don't need one. You can give your agen
 Your agent can study a video and write down its style: how fast it cuts, and its colors, text and movement. It uses only the style, never the footage, music, artwork or words.
 
 One video can have more than one movement style, like a calm start and a bouncy ending. You approve them in the plan.
+
+## Sound and music
+
+Your agent finds free sound effects, and helps you choose music. If you have your own music, give it the file. If not, you can download a free track from the [YouTube Audio Library](https://support.google.com/youtube/answer/3376882).
+
+Some free sounds need a credit. Your agent gives you the text to paste into the video's description.
+
+Your agent can measure sound but can't hear it, so listen to the whole video before you export.
+
+## Thumbnails
+
+Say "Suggest thumbnails for this video". Your agent suggests ideas from your video, then designs the ones you pick. They match the shape used where you post, wide or vertical, and are saved in the video's `thumbnail/` folder.
 
 ## Fix misheard names
 

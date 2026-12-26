@@ -34,6 +34,13 @@
       "skillPath": "skills/motion-art-direction/SKILL.md",
       "source": "iart-ai/motion-skills",
       "sourceType": "github"
+    },
+    "youtube-packaging": {
+      "commit": "a28bda214dd1a40f7ed1a9bde8ba438f65d908b5",
+      "computedHash": "88f7af69c6678a6563c11ff8ce9c7607688497af3ecbf78b2d915f10c5b811e2",
+      "skillPath": "skills/youtube-packaging/SKILL.md",
+      "source": "ravsau/youtuber-skills",
+      "sourceType": "github"
     }
   },
   "version": 2

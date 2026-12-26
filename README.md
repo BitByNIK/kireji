@@ -26,6 +26,8 @@ Kireji is new, so some parts haven't been tried yet.
 | Cutting talking footage by its words | Not tested |
 | Learning a style from a video | Not tested |
 | Color and captions | Not tested |
+| Thumbnail ideas and designs | Not tested |
+| Finding free sound effects and music | Not tested |
 | Mac with Apple Silicon | Tested |
 | Windows and Linux | Not tested |
 | Claude desktop app | Tested |
@@ -52,7 +54,7 @@ No clip? Say: "Make a 15-second motion video about ..."
 
 ## More
 
-- [Using Kireji](docs/using-kireji.md): types of video, your footage, files and styles
+- [Using Kireji](docs/using-kireji.md): types of video, your footage, files, styles, sound and thumbnails
 - [Problems and fixes](docs/problems.md)
 - [Using another agent](docs/other-agents.md)
 
@@ -62,7 +64,7 @@ Transcription, editing and rendering run on your computer. The AI agent usually 
 
 ## Credits
 
-Kireji relies on the tools above, and on [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) by Samuel Gursky, [motion-skills](https://github.com/iart-ai/motion-skills) by iart.ai and [yt-dlp](https://github.com/yt-dlp/yt-dlp). Each has its own license. Kireji is not affiliated with any of them.
+Kireji relies on the tools above, and on [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) by Samuel Gursky, [motion-skills](https://github.com/iart-ai/motion-skills) by iart.ai, [youtuber-skills](https://github.com/ravsau/youtuber-skills) by ravsau and [yt-dlp](https://github.com/yt-dlp/yt-dlp). Each has its own license. Kireji is not affiliated with any of them.
 
 ## License
 
