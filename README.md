@@ -28,7 +28,7 @@ Kireji is new, so some parts haven't been tried yet.
 | Color and captions | Not tested |
 | Mac with Apple Silicon | Tested |
 | Windows and Linux | Not tested |
-| Claude | Tested |
+| Claude desktop app | Tested |
 | Other AI agents | Not tested |
 
 ## Setup
@@ -58,7 +58,7 @@ No clip? Say: "Make a 15-second motion video about ..."
 
 ## Privacy
 
-Transcription, editing and rendering run on your computer. The AI agent usually does not: transcript text and any video frames it looks at are sent to the company that runs its model. HyperFrames also collects usage data unless you turn it off with `npx hyperframes telemetry disable`. Your footage, transcripts and exports are ignored by git.
+Transcription, editing and rendering run on your computer. The AI agent usually runs online, so transcript text and any video frames it looks at are sent to the company that runs its model. HyperFrames also collects usage data unless you turn it off with `npx hyperframes telemetry disable`. Your footage, transcripts and exports are ignored by git.
 
 ## Credits
 

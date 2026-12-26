@@ -30,6 +30,6 @@ Your agent can study a video and write down its style: how fast it cuts, and its
 
 One video can have more than one movement style, like a calm start and a bouncy ending. You approve them in the plan.
 
-## Names it gets wrong
+## Fix misheard names
 
-Create `names.txt` in the main folder with one fix per line, like `cloud code => Claude Code`. It is not shared.
+If your agent keeps writing a name wrong, create `names.txt` in the main folder with one fix per line, like `cloud code => Claude Code`. It is not shared.

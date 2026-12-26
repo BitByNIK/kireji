@@ -34,4 +34,4 @@ ffmpeg -hide_banner -nostats -i VIDEO -an -vf "freezedetect=n=-60dB:d=2,blackdet
 
 ## Report
 
-One line per check: OK, or what is wrong and where. Suggest a fix, and wait for the user before doing anything.
+One line per check: OK, or what is wrong and where. Explain it in plain words, such as "a bit quiet for YouTube", with the number after it. Suggest a fix, and wait for the user before doing anything.

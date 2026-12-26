@@ -21,9 +21,9 @@ Commands in the skills are written for a Mac. On Windows or Linux, use the match
 - This setup uses the free version of Resolve. Don't plan around paid features. If one is needed, say so and offer another way.
 - Don't update Resolve. Version 21.1 removed the Python scripting this setup needs.
 - Calling a Resolve tool while Resolve is closed may launch it without the Python setting it needs. Ask the user to open it and start the bridge, as in the last step of the setup page for their system, `docs/setup-*.md`.
-- Transcribe with `whisper-cli`, not `whisper-cpp` or `npx hyperframes transcribe`. We already have a better model in `models/`.
+- To turn speech into text, use `whisper-cli` with the speech model in `models/`. It is larger than the one `npx hyperframes transcribe` uses by default. The Homebrew package is called `whisper-cpp`, but the command is `whisper-cli`.
 - To avoid a Chrome download, set `HYPERFRAMES_BROWSER_PATH` to the installed Chrome.
-- Resolve rejected the export quality label "Best". The "H.264 Master" preset worked.
+- Export with the "H.264 Master" preset. Resolve rejects the quality label "Best".
 - A script can't set the project's playback frame rate. Ask the user to set it in Project Settings before any clips are added, then read it back. The wrong rate plays in slow motion.
 - The Resolve connector can't export into a video's `exports/` folder. Export to a temporary folder and copy the file in with `cp -n`. Check with `cmp` that the two files are identical, then delete the temporary one without asking. If they differ, keep both and tell the user.
 

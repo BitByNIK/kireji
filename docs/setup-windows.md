@@ -48,6 +48,8 @@ If asked, choose your agent and install for **this project**. You can say no to 
 
 ## 4. Speech model (about 1.6 GB)
 
+This turns the speech in your clips into text, on your computer.
+
 ```powershell
 curl.exe -L --fail --create-dirs -o models/ggml-large-v3-turbo.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin
 ```

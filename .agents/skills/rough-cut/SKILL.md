@@ -49,7 +49,7 @@ Read the kept lines together to check that they still make sense. Show the list 
 ## 5. Check
 
 - Compare the clip count, order and lengths on the timeline with `cuts.txt`.
-- Check the sound level at each cut. Speech running right up to a cut may be clipped.
+- Check the sound level at each cut. If speech runs right up to a cut, the start or end of a word may be cut off.
 - List doubtful cuts with their times, and ask the user to watch the timeline. Fix what they agree to.
 
 Add what needed fixing to `notes.md`.

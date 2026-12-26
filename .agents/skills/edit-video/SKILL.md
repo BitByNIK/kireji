@@ -98,7 +98,7 @@ Show one sample frame before making the rest.
 - **Graphics and captions:** use `hyperframes`. Render overlays with `--format mov` and place them on a track above the footage.
 - **Ready-made pieces:** before building a title, transition, chart or effect by hand, search with `hyperframes-registry`. List what you want to add and get the user's approval before downloading.
 - **Music, sound effects, icons and logos:** use `media-use`, with free options only. Ask before signing in to anything. Write each file's source and license in `notes.md`.
-- **Everything else:** no skill exists yet. Say what you will do, try it on a small part, show it, then continue. Record what worked in `notes.md`, so it can become a skill.
+- **Color, choosing music, cutting by picture and reframing:** we have no skill for these yet. Say what you will do, try it on a small part, show it, then continue. Record what worked in `notes.md`, so it can become a skill.
 
 Before changing an approved timeline, duplicate it as a backup. If the cut changes after graphics or sound were added, recheck their timing. Tick each step in `plan.md` when the user accepts it.
 

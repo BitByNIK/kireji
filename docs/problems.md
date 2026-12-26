@@ -21,4 +21,4 @@ Something else wrong? [Open an issue](https://github.com/BitByNIK/kireji/issues)
 | Problem | Try |
 |---|---|
 | HyperFrames wants to download Chrome | Allow it, or ask your agent to use the Chrome you have |
-| yt-dlp stops working | Update it. Websites change often. |
+| yt-dlp stops working | Websites change often, so update it. Run the `uv pip install` command from your setup page again, with `--upgrade` at the end. |
