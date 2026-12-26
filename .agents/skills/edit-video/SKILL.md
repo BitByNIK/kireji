@@ -59,7 +59,7 @@ Create a folder only when it is needed.
 |---|---|
 | `raw/` | Copies of the clips |
 | `audio/` | Voiceover, music and effects from the user |
-| `reference/` | Style examples from the user |
+| `reference/` | Style examples, only for study. Never put them in the video |
 | `transcript/` | Extracted audio and word timings |
 | `cuts.txt` | Approved keep and drop list |
 | `graphics/` | HyperFrames project |
@@ -76,12 +76,28 @@ A style applies to this video only. Never make one the default unless the user a
 - **Description or reference:** write the colors, fonts, spacing and movement into `graphics/frame.md`. Borrow the look, not logos, characters or artwork. Ask what they like about it, since screenshots don't show movement.
 - **Not sure:** suggest two or three that fit the video.
 
+**Movement:** use `motion-art-direction` to choose how things move. A video can have more than one movement style. Keep each part consistent, change only for a reason such as a new scene or mood, and keep something shared, like the colors, font or sound. This replaces that skill's rule of one style per project. List the style of each part in `plan.md`.
+
 Show one sample frame before making the rest.
+
+### Learn a style from a video
+
+1. Use a file from the user, or a link they ask you to download. YouTube's terms don't allow most downloads, so say that once and let them decide. For a link, run this from the video's folder:
+
+   ```bash
+   ../../.tools/venv/bin/yt-dlp --js-runtimes node --no-playlist --no-overwrites -P reference "LINK"
+   ```
+
+2. Study it with `ffprobe`, `ffmpeg` and still frames: shot lengths, transitions, colors, text size and placement, captions, movement, speaking pace and loudness. Look at several frames in a row to see movement.
+3. Write it in `graphics/frame.md`. Keep what you measured apart from what you guessed.
+4. Use the style with new content. Never reuse the footage, music, artwork, logos, characters or words.
 
 ## 4. Do the steps
 
 - **Cut by words:** use `rough-cut`.
 - **Graphics and captions:** use `hyperframes`. Render overlays with `--format mov` and place them on a track above the footage.
+- **Ready-made pieces:** before building a title, transition, chart or effect by hand, search with `hyperframes-registry`. List what you want to add and get the user's approval before downloading.
+- **Music, sound effects, icons and logos:** use `media-use`, with free options only. Ask before signing in to anything. Write each file's source and license in `notes.md`.
 - **Everything else:** no skill exists yet. Say what you will do, try it on a small part, show it, then continue. Record what worked in `notes.md`, so it can become a skill.
 
 Before changing an approved timeline, duplicate it as a backup. If the cut changes after graphics or sound were added, recheck their timing. Tick each step in `plan.md` when the user accepts it.

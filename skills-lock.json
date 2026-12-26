@@ -13,6 +13,27 @@
       "skillPath": "skills/hyperframes-cli/SKILL.md",
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "be9cd8bdd2ec3dde107f2512179af15ed0226b72",
+      "computedHash": "e42dc988157fc59f9ec9f0b0cc4b8e6b597519970b0c845ffa035920cbeda06a",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "be9cd8bdd2ec3dde107f2512179af15ed0226b72",
+      "computedHash": "0f3713e904a2db65e109bdb03fcea187e82363b8f0c792ea0f31e97aaf71ba51",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "motion-art-direction": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "5ae2ee239b41f8183b14ae3cbaf0a328a7ed49909e390a93f22ffceff1e0a80e",
+      "skillPath": "skills/motion-art-direction/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
     }
   },
   "version": 2

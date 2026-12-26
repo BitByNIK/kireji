@@ -2,6 +2,7 @@
 CLAUDE.local.md
 .claude/settings.local.json
 .mcp.json
+.vscode/mcp.json
 .DS_Store
 
 # Footage, transcripts and exports
